@@ -10,28 +10,60 @@
 
 <body>
     <!-- Navbar -->
-    <header class="flex items-center justify-between px-12 py-4 bg-linear-to-r from-gray-300 to-purple-200">
-        <h1 class="font-mono font-bold border-t-2 border-b-2 text-2xl text-blue-700 ">IRMAKTAN</h1>
-        <ul class="flex space-x-8">
-            <li class="hover:border-b hover:text-blue-700 transition-all cursor-pointer">Ana Sayfa</li>
-            <li class="hover:border-b hover:text-blue-700 transition-all cursor-pointer">Hakkımızda</li>
-            <li class="hover:border-b hover:text-blue-700 transition-all cursor-pointer">İletişim</li>
-        </ul>
-        <button class="bg-blue-400 hover:bg-blue-700 text-white font-bold py-2 px-4 cursor-pointer rounded-lg hover:shadow-xl transition-all">Giriş Yap</button>
-    </header>
-    <div>
-        <div class="flex max-w-3xl my-16 mx-auto space-x-16 items-center">
-            <img src="irmak-pp.webp" class="rounded-xl" width="300" />
-            <div class="space-y-4">
-                <h2 class="font-bold text-3xl">IRMAK ATICI</h2>
-                <h3 class="font-bold">Communication Designer & Product Manager</h3>
-                <p>Based in Turkey & Specilising in designing and managing mobile applications and websites</p>
+    <div class="min-h-screen"> <!-- minimum yükseklik ekran -->
+        <header class="flex items-center justify-between px-12 py-4 bg-linear-to-r from-gray-300 to-purple-200">
+            <h1 class="font-mono font-bold border-t-2 border-b-2 text-2xl text-blue-700 ">IRMAKTAN</h1>
+            <ul class="flex space-x-8">
+                <li class="hover:border-b hover:text-blue-700 transition-all cursor-pointer">Ana Sayfa</li>
+                <li class="hover:border-b hover:text-blue-700 transition-all cursor-pointer">Hakkımızda</li>
+                <li class="hover:border-b hover:text-blue-700 transition-all cursor-pointer">İletişim</li>
+            </ul>
+            <button class="bg-blue-400 hover:bg-blue-700 text-white font-bold py-2 px-4 cursor-pointer rounded-lg hover:shadow-xl transition-all">Giriş Yap</button>
+        </header>
+        <div>
+            <div class="flex max-w-3xl my-16 mx-auto space-x-16 items-center">
+                <img src="irmak-pp.webp" class="rounded-xl" width="300" />
+                <div class="space-y-4">
+                    <h2 class="font-bold text-3xl">IRMAK ATICI</h2>
+                    <h3 class="font-bold">Communication Designer & Product Manager</h3>
+                    <p>Based in Turkey & Specilising in designing and managing mobile applications and websites</p>
+                </div>
             </div>
         </div>
     </div>
     <!-- Footer -->
     <footer>
-
+        <div class="flex flex-col md:flex-row justify-between bg-gray-100/50 p-8"> 
+            <!-- mediumdan büyükken yan yana dizilsin, küçükken üst üste -->
+            <!--  -->
+            <!-- row: satır demektir, yatay diz manasındadır. -->
+            <!-- col: kolon demektir, diken (üst üste) diz manasındadır. -->
+            <div class="flex w-full border-b md:border-b-0 md:border-l p-2">
+                <ul class="space-y-2">
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Ana Sayfa</li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Hakkımızda</li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">İletişim</li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Adres: Kadıköy, Caferağa mah. no:12</li>
+                </ul>
+            </div>
+            <div class="flex w-full border-b md:border-b-0 md:border-l p-2">
+                <ul class="space-y-2">
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Kariyer</li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Fırsatlar</li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Etkinklikler</li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">S.S.S.</li>
+                </ul>
+            </div>
+            <div class="flex w-full border-b md:border-b-0 md:border-l p-2">
+                 <ul class="space-y-2">
+                    <li>
+                        <img src="logo.webp" class="h-24" />  <!-- src = source yani kaynak demektir. -->
+                    </li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Tel: 05320000000</li>
+                    <li class="text-gray-600 hover:text-black cursor-pointer hover:underline">Mail: example@example.com</li>
+                </ul>
+            </div>
+        </div>
     </footer>
 </body>
 
